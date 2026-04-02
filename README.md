@@ -22,7 +22,7 @@ To ensure a professional-grade schema, the following methodologies were applied:
     * Mapped **1:1 Identity Relationships**, specifically for cases where a Customer is also a licensed Pilot.
 
 ## Database Schema (ERD)
-![ERD Diagram](./ERD.PNG)
+![SVAIS ERD Diagram](./ERD.png)
 *(Note: The diagram illustrates the full relational structure including primary keys, foreign keys, and attribute definitions.)*
 
 ## Core Data Relationships
